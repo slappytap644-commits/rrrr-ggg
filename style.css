@@ -1,0 +1,666 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #f7f3ec;
+    color: #30231c;
+    font-family: 'DM Sans', sans-serif;
+}
+
+header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 25px 8%;
+    background: #f7f3ec;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo {
+    font-family: 'Playfair Display', serif;
+    font-size: 30px;
+    font-weight: bold;
+    color: #30231c;
+    text-decoration: none;
+}
+
+.logo span, h1 span {
+    color: #a66c42;
+}
+
+nav {
+    display: flex;
+    gap: 30px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #65574d;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+nav a:hover, nav a.active {
+    color: #a66c42;
+}
+
+.nav-btn, .main-btn {
+    display: inline-block;
+    background: #39281e;
+    color: white;
+    padding: 14px 25px;
+    text-decoration: none;
+    border: none;
+    cursor: pointer;
+    transition: 0.3s;
+    font-size: 14px;
+}
+
+.nav-btn:hover, .main-btn:hover {
+    background: #a66c42;
+    transform: translateY(-3px);
+}
+
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 65px 8%;
+    gap: 50px;
+}
+
+.hero-content {
+    flex: 1;
+    animation: fadeUp 1s ease;
+}
+
+.subtitle {
+    color: #a66c42;
+    font-size: 12px;
+    letter-spacing: 3px;
+    margin-bottom: 25px;
+    font-weight: bold;
+}
+
+h1 {
+    font-family: 'Playfair Dispay', serif;
+    font-size: clamp(48px, 6vw, 85px);
+    line-height: 1.1;
+    margin-bottom: 25px;
+}
+
+.hero-text {
+    color: #78695e;
+    line-height: 1.8;
+    margin-bottom: 35px;
+    max-width: 400px;
+}
+
+.hero-image {
+    flex: 1;
+    position: relative;
+}
+
+.hero-image img {
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+    border-radius: 4px;
+}
+
+.image-label {
+    position: absolute;
+    bottom: 25px;
+    left: -25px;
+    background: #fffaf2;
+    padding: 20px;
+    font-family: 'Playfair Display', serif;
+    font-size: 16px;
+}
+
+.features {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.features h2 {
+    color: #a66c42;
+    font-family: 'Playfair Display', serif;
+    font-size: 35px;
+    margin-bottom: 15px;
+}
+
+.features h3 {
+    margin-bottom: 10px;
+}
+
+.features p {
+    color: #78695e;
+    font-size: 14px;
+}
+
+.popular, .menu-section {
+    padding: 90px 8%;
+}
+
+.section-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 40px;
+}
+
+.section-heading a {
+    color: #a66c42;
+    text-decoration: none;
+}
+
+.popular .prodoct-grid {
+
+    display: grid;
+
+    grid-template-columns: repeat(3, 1fr);
+
+    gap: 30px;
+
+}
+
+.product-grid {
+
+    display: grid;
+
+    grid-template-columns: repeat(3, 1fr);
+
+    gap: 30px;
+
+}
+
+.product-card {
+
+    background: #fffaf4;
+
+    padding: 15px;
+
+    transition: 0.3s;
+
+}
+
+.product-card:hover {
+
+    transform: translateY(-8px);
+
+    box-shadow: 0 15px 35px #39281e15;
+
+}
+
+.product-card img {
+
+    width: 100%;
+
+    height: 280px;
+
+    object-fit: cover;
+
+    object-position: center;
+
+    border-radius: 4px;
+
+    margin-bottom: 20px;
+
+    display: block;
+
+}
+
+.product-card h3 {
+
+    font-family: ‘Playfair Display’, serif;
+
+    font-size: 23px;
+
+    margin-bottom: 8px;
+
+}
+
+.product-card p {
+
+    color: #897b70;
+
+    font-size: 13px;
+
+    margin-bottom: 15px;
+
+}
+
+.product-card strong {
+
+    display: block;
+
+    color: #a66c42;
+
+    margin-bottom: 15px;
+
+}
+
+.add-btn {
+
+    width: 100%;
+
+    padding: 12px;
+
+    background: #39281e;
+
+    color: white;
+
+    border: none;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+
+}
+
+.add-btn:hover {
+
+    background: #a66c42;
+
+}
+
+.page-hero {
+
+    text-align: center;
+
+    padding: 90px 20px;
+
+    background: #eae2d6;
+
+}
+
+.page-hero h1 {
+
+    font-size: 65px;
+
+}
+
+.page-hero p:last-child {
+
+    color: #78695e;
+
+}
+
+.about-content {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 70px;
+
+    padding: 90px 8%;
+
+}
+
+.about-image, .about-text {
+
+    flex: 1;
+
+}
+
+.about-image img {
+
+    width: 100%;
+
+    height: 450px;
+
+    object-fit: cover;
+
+}
+
+.about-text h2 {
+
+    margin-bottom: 25px;
+
+}
+
+.about-text p:not(.subtitle) {
+
+    color: #78695e;
+
+    line-height: 1.9;
+
+    margin-bottom: 25px;
+
+}
+
+.about-text .main-btn {
+
+    margin-top: 15px;
+
+}
+
+.contact-section {
+
+    display: grid;
+
+    grid-template-columns: 1fr 1fr;
+
+    gap: 70px;
+
+    padding: 90px 10%;
+
+}
+
+.contact-info h2, form h2 {
+
+    font-family: ‘Playfair Display’, serif;
+
+    font-size: 32px;
+
+    margin-bottom: 30px;
+
+}
+
+.contact-info p {
+
+    margin-bottom: 25px;
+
+    color: #78695e;
+
+}
+
+form {
+
+    display: flex;
+
+    flex-direction: column;
+
+}
+
+form label {
+
+    margin: 15px 0 8px;
+
+    font-size: 14px;
+
+}
+
+form input, form textarea {
+
+    padding: 15px;
+
+    border: 1px solid #ded4c8;
+
+    background: #fffaf4;
+
+    outline: none;
+
+    font-family: inherit;
+
+}
+
+form input:focus, form textarea:focus {
+
+    border-color: #a66c42;
+
+}
+
+form textarea {
+
+    height: 130px;
+
+    resize: vertical;
+
+}
+
+form button {
+
+    margin-top: 20px;
+
+}
+
+#form-message {
+
+    margin-top: 15px;
+
+    color: #6d8a4b;
+
+}
+
+.cart-box {
+
+    margin-top: 50px;
+
+    background: #eae2d6;
+
+    padding: 30px;
+
+}
+
+.cart-box h2 {
+
+    font-family: ‘Playfair Display’, serif;
+
+    margin-bottom: 20px;
+
+}
+
+.cart-box h3 {
+
+    margin: 20px 0;
+
+}
+
+.cart-item {
+
+    display: flex;
+
+    justify-content: space-between;
+
+    padding: 10px 0;
+
+    border-bottom: 1px solid #d4c8ba;
+
+}
+
+footer {
+
+    background: #30231c;
+
+    color: #f7f3ec;
+
+    padding: 35px 8%;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+}
+
+footer .logo {
+
+    color: #f7f3ec;
+
+}
+
+footer p {
+
+    font-size: 13px;
+
+    color: #c7b9ac;
+
+}
+
+@keyframes fadeUp {
+
+    from {
+
+        opacity: 0;
+
+        transform: translateY(30px);
+
+    }
+
+    to {
+
+        opacity: 1;
+
+        transform: translateY(0);
+
+    }
+
+}
+
+@media (max-width: 768px) {
+
+    header {
+
+        flex-wrap: wrap;
+
+        gap: 18px;
+
+        padding: 20px 5%;
+
+    }
+
+    nav {
+
+        order: 3;
+
+        width: 100%;
+
+        justify-content: space-between;
+
+        gap: 8px;
+
+    }
+
+    nav a {
+
+        font-size: 11px;
+
+    }
+
+    .nav-btn {
+
+        padding: 10px 12px;
+
+        font-size: 12px;
+
+    }
+
+    .hero {
+
+        flex-direction: column;
+
+        padding: 50px 6%;
+
+    }
+
+    .hero-image img {
+
+        height: 350px;
+
+    }
+
+    .features, .product-grid {
+
+        grid-template-columns: 1fr;
+
+    }
+
+    .popular, .menu-section {
+
+        padding: 60px 6%;
+
+    }
+
+    .section-heading {
+
+        gap: 20px;
+
+        align-items: flex-start;
+
+        flex-direction: column;
+
+    }
+
+    .about-content {
+
+        flex-direction: column;
+
+        padding: 60px 6%;
+
+    }
+
+    .about-image img {
+
+        height: 300px;
+
+    }
+
+    .contact-section {
+
+grid-template-columns: 1fr;
+
+        padding: 60px 7%;
+
+    }
+
+    .page-hero h1 {
+
+        font-size: 45px;
+
+    }
+
+    footer {
+
+        flex-direction: column;
+
+        gap: 20px;
+
+        text-align: center;
+
+    }
+
+}
+
+.popular .product-grid {
+    align-items: start;
+}
+
+.popular .product-card {
+    overflow: hidden;
+}
+
+.popular .product-card img {
+    width: 100%;
+    height: 280px;
+    object-fit: contain;
+    background: #f8f6ef;
+    display: block;
+    margin-bottom: 20px;
+}
+
+.features {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding-bottom: 10pxssss ;
+}
+
+.feature {
+    flex: 1;
+}
